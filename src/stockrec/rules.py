@@ -119,7 +119,7 @@ def reconcile(
             continue
 
         variance = cntline.qty - sysline.qty
-        pct = (variance / sysline.qty * 100.0) if sysline.qty != 0 else None
+        pct = (variance / sysline.qty * 100.0) if sysline.qty > 0 else None
         value_impact = variance * unit_value if unit_value is not None else None
 
         if sysline.qty < 0:
