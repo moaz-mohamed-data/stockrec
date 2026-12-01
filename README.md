@@ -23,7 +23,7 @@ Other behaviour worth knowing:
 
 ## Install and run
 
-Requires Python 3.9 or newer and nothing else at runtime.
+Requires Python 3.10 or newer and nothing else at runtime.
 
 ```bash
 pip install -e ".[dev]"
